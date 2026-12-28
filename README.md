@@ -1,5 +1,7 @@
 # Ronit Parmar — Portfolio
 
+**Live:** [ronitdev-inky.vercel.app](https://ronitdev-inky.vercel.app)
+
 Interactive AI/ML & full-stack developer portfolio built as a zero-build static web app (WebGL2 spiral/list/glass shaders, `FallingText` physics, `LogoLoop` marquee, `SwarmCursor` contact card, `AgentRelay` case-study architecture diagrams, and a 54-second procedural AI Video Reel synced with stereo AAC audio).
 
 ## Local Preview
