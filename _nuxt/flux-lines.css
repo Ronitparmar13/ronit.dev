@@ -1,0 +1,103 @@
+/* FluxLines.css — full-viewport shader background scoped to List view */
+.flux-lines-container {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+  background: #0a0a0a;
+  transition: filter 0.4s ease, scale 0.45s ease;
+  will-change: filter, scale;
+}
+
+/* Soft center vignette so bright contour lines stay vivid around the edges without competing with centered white titles */
+.flux-lines-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 48% 68% at 50% 52%,
+    rgba(10, 10, 10, 0.54) 0%,
+    rgba(10, 10, 10, 0.26) 58%,
+    rgba(10, 10, 10, 0) 100%
+  );
+}
+
+.flux-lines-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Hide the default spiral WebGL canvas and grid SVG only while List view is active */
+body:has(.flux-lines-container) > #__nuxt > svg[data-v-eaba2af4],
+body:has(.flux-lines-container) canvas.webgl[data-v-eddc8cdc] {
+  opacity: 0 !important;
+  pointer-events: none;
+}
+
+/* Subtle readability halo behind list titles when bright contour lines cross behind text */
+body:has(.flux-lines-container) .wrapper[data-v-80516469] .project p[data-v-80516469] {
+  text-shadow: 0 2px 26px rgba(10, 10, 10, 0.92), 0 0 12px rgba(10, 10, 10, 0.85);
+}
+
+body:has(.flux-lines-container) .switch[data-v-c8f918c1] {
+  padding: 10rem 20rem;
+  top: calc(var(--grid-margin) + 5rem);
+  border-radius: 999px;
+  background: rgba(10, 10, 10, 0.52);
+  border: 1px solid rgba(250, 250, 250, 0.14);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Smooth focus-pull rack-blur when hovering any project name in List view */
+body:has(.flux-lines-container) .wrapper[data-v-80516469] .project p[data-v-80516469] {
+  transition: opacity 0.35s ease, filter 0.35s ease;
+  will-change: filter, opacity;
+}
+
+body:has(.flux-lines-container) .home-overlay-wrapper[data-v-45b43e3b] > .wrapper[data-v-39512f8f],
+body:has(.flux-lines-container) .home-overlay-wrapper[data-v-45b43e3b] > .switch[data-v-c8f918c1],
+body:has(.flux-lines-container) .home-overlay-wrapper[data-v-45b43e3b] > nav[data-v-05b22510] > .wrapper[data-v-cf355cbc],
+body:has(.flux-lines-container) .home-overlay-wrapper[data-v-45b43e3b] > .showreel-thumbnail[data-v-447240ac],
+body:has(.flux-lines-container) .sound-button[data-v-5facbeaf] {
+  transition: filter 0.35s ease, opacity 0.35s ease;
+}
+
+body:has(.flux-lines-container) .home-overlay-wrapper[data-v-45b43e3b] > nav[data-v-05b22510] > .subwrapper[data-v-b1c462f7] {
+  transition: width 0.9s var(--ease-spring), height 1s var(--ease-spring), border-radius 0.9s ease, filter 0.35s ease, opacity 0.35s ease;
+}
+
+@media screen and (hover: hover) and (pointer: fine) {
+  body:has(.flux-lines-container):not(:has(.subwrapper.opened)):has(.wrapper[data-v-80516469] .project p:hover) .flux-lines-container {
+    filter: blur(6px) brightness(0.8);
+    scale: 1.025;
+  }
+
+  body:has(.flux-lines-container):not(:has(.subwrapper.opened)):has(.wrapper[data-v-80516469] .project p:hover) .wrapper[data-v-80516469] .project p[data-v-80516469]:not(:hover) {
+    filter: blur(3.5px);
+    opacity: 0.36;
+  }
+
+  body:has(.flux-lines-container):not(:has(.subwrapper.opened)):has(.wrapper[data-v-80516469] .project p:hover) .wrapper[data-v-80516469] .project p[data-v-80516469]:hover {
+    filter: blur(0);
+    opacity: 1;
+    transition: opacity 0.22s ease, filter 0.22s ease;
+  }
+
+  body:has(.flux-lines-container):not(:has(.subwrapper.opened)):has(.wrapper[data-v-80516469] .project p:hover) .home-overlay-wrapper[data-v-45b43e3b] > .wrapper[data-v-39512f8f],
+  body:has(.flux-lines-container):not(:has(.subwrapper.opened)):has(.wrapper[data-v-80516469] .project p:hover) .home-overlay-wrapper[data-v-45b43e3b] > .switch[data-v-c8f918c1],
+  body:has(.flux-lines-container):not(:has(.subwrapper.opened)):has(.wrapper[data-v-80516469] .project p:hover) .home-overlay-wrapper[data-v-45b43e3b] > nav[data-v-05b22510] > .wrapper[data-v-cf355cbc],
+  body:has(.flux-lines-container):not(:has(.subwrapper.opened)):has(.wrapper[data-v-80516469] .project p:hover) .home-overlay-wrapper[data-v-45b43e3b] > nav[data-v-05b22510] > .subwrapper[data-v-b1c462f7],
+  body:has(.flux-lines-container):not(:has(.subwrapper.opened)):has(.wrapper[data-v-80516469] .project p:hover) .home-overlay-wrapper[data-v-45b43e3b] > .showreel-thumbnail[data-v-447240ac],
+  body:has(.flux-lines-container):not(:has(.subwrapper.opened)):has(.wrapper[data-v-80516469] .project p:hover) .sound-button[data-v-5facbeaf] {
+    filter: blur(3.5px);
+    opacity: 0.45;
+  }
+}
