@@ -9,8 +9,24 @@
     click: Object.assign(new Audio("/sounds/click.ogg"), { volume: 0.24 }),
   };
 
+  function isSoundEnabled() {
+    if (!soundEnabled) return false;
+    if (typeof window.__PORTFOLIO_SOUND_ENABLED__ === "boolean" && !window.__PORTFOLIO_SOUND_ENABLED__) return false;
+    if (document.querySelector(".loader")) return false;
+    return true;
+  }
+
+  function stopAllSounds() {
+    Object.values(soundFiles).forEach(player => {
+      try {
+        player.pause();
+        player.currentTime = 0;
+      } catch {}
+    });
+  }
+
   function playSound(name) {
-    if (!soundEnabled) return;
+    if (!isSoundEnabled()) return;
     const player = soundFiles[name];
     if (!player) return;
     player.currentTime = 0;
@@ -28,11 +44,16 @@
   }
 
   function mountSounds() {
-    const soundButton = document.querySelector(".sound-button");
-    if (soundButton) soundEnabled = !soundButton.querySelector("svg.absolute");
+    if (typeof window.__PORTFOLIO_SOUND_ENABLED__ === "boolean") {
+      soundEnabled = window.__PORTFOLIO_SOUND_ENABLED__;
+    } else {
+      const soundButton = document.querySelector(".sound-button");
+      if (soundButton) soundEnabled = !soundButton.querySelector("svg.absolute");
+    }
 
-    document.addEventListener("portfolio-sound-state", event => {
+    window.addEventListener("portfolio-sound-state", event => {
       soundEnabled = Boolean(event.detail?.enabled);
+      if (!soundEnabled) stopAllSounds();
     });
 
     document.addEventListener("pointerover", event => {
