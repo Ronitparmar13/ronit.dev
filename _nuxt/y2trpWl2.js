@@ -1,5 +1,5 @@
 import{L as K,u as Q,M as ee,N as O,O as te,d as g,P as ne,K as x,Q as re,r as f,o as P,g as S,S as q,a as M,c as b,b as u,i as v,t as B,m as _,p as j,E as oe,_ as N,R as se,U as H,V as ae,F as ie,j as le,x as k,h as I,W as ce,X as ue,y as pe,v as U,l as W,Y as L,k as m,Z as de,z as A,T as me,$ as ge,a0 as fe,a1 as ye,a2 as z,D as F,H as ve,a3 as he,J as Se,q as Y,a4 as _e,f as be,a5 as je,s as xe,w as we}from"#entry";
-import{PROJECT_DETAILS as PD}from"./project-details.js";
+import{PROJECT_DETAILS as PD}from"./project-details.js?v=2";
 import{mountAgentRelay as AR}from"./agent-relay.js";
 
 function Pe(e){const t=e||Q();return t.ssrContext?.head||t.runWithContext(()=>{if(ee()){const n=O(te);if(!n)throw new Error("[nuxt] [unhead] Missing Unhead instance.");return n}})}

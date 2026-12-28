@@ -1,6 +1,6 @@
 export const PROJECT_DETAILS = {
   "multi-agent-business-assistant": {
-    hero: "/Resources/hero-multi-agent-business-assistant.png",
+    hero: "/Resources/hero-multi-agent-business-assistant.webp",
     index: "01",
     category: "Multi-Agent System",
     status: "Architecture Scaffold",
@@ -46,12 +46,12 @@ export const PROJECT_DETAILS = {
     ],
     plates: [
       {
-        src: "/Resources/plate-multi-agent-business-assistant-1.png",
+        src: "/Resources/plate-multi-agent-business-assistant-1.webp",
         tag: "Architecture Blueprint",
         caption: "Supervisor routing across RAG support, lead management, analytics, and handoff",
       },
       {
-        src: "/Resources/plate-multi-agent-business-assistant-2.png",
+        src: "/Resources/plate-multi-agent-business-assistant-2.webp",
         tag: "Repository Topology",
         caption: "Clean backend/frontend/evaluation directory separation prepared for LangGraph",
       },
@@ -59,7 +59,7 @@ export const PROJECT_DETAILS = {
   },
 
   liftlink: {
-    hero: "/Resources/hero-liftlink.png",
+    hero: "/Resources/hero-liftlink.webp",
     index: "02",
     category: "Campus Mobility",
     status: "Campus PWA",
@@ -105,12 +105,12 @@ export const PROJECT_DETAILS = {
     ],
     plates: [
       {
-        src: "/Resources/plate-liftlink-1.png",
+        src: "/Resources/plate-liftlink-1.webp",
         tag: "Route Match View",
         caption: "500 m corridor matching, campus POI lookup, and K-Means pickup hotspots",
       },
       {
-        src: "/Resources/plate-liftlink-2.png",
+        src: "/Resources/plate-liftlink-2.webp",
         tag: "System Architecture",
         caption: "React PWA -> Firebase Admin -> FastAPI -> MongoDB Atlas 2dsphere & ML layer",
       },
@@ -118,7 +118,7 @@ export const PROJECT_DETAILS = {
   },
 
   agenthq: {
-    hero: "/Resources/hero-agenthq.png",
+    hero: "/Resources/hero-agenthq.webp",
     index: "03",
     category: "Autonomous Software",
     status: "Active Development",
@@ -164,12 +164,12 @@ export const PROJECT_DETAILS = {
     ],
     plates: [
       {
-        src: "/Resources/plate-agenthq-1.png",
+        src: "/Resources/plate-agenthq-1.webp",
         tag: "Virtual Office Board",
         caption: "Manager delegation graph linking Designer, Frontend, Backend, and QA loop",
       },
       {
-        src: "/Resources/plate-agenthq-2.png",
+        src: "/Resources/plate-agenthq-2.webp",
         tag: "Modular Monolith",
         caption: "Layered Flask + SQLAlchemy runtime separating reasoning, tools, and state",
       },
@@ -177,7 +177,7 @@ export const PROJECT_DETAILS = {
   },
 
   "ats-resume-refiner": {
-    hero: "/Resources/hero-ats-resume-refiner.png",
+    hero: "/Resources/hero-ats-resume-refiner.webp",
     index: "04",
     category: "Generative AI",
     status: "Working App",
@@ -224,12 +224,12 @@ export const PROJECT_DETAILS = {
     ],
     plates: [
       {
-        src: "/Resources/plate-ats-resume-refiner-1.png",
+        src: "/Resources/plate-ats-resume-refiner-1.webp",
         tag: "Tailoring & Guardrail UI",
         caption: "Match score breakdown paired with grounded bullet rephrasing workflow",
       },
       {
-        src: "/Resources/plate-ats-resume-refiner-2.png",
+        src: "/Resources/plate-ats-resume-refiner-2.webp",
         tag: "Service Architecture",
         caption: "Five isolated FastAPI services from PDF/DOCX parse to ReportLab export",
       },
@@ -237,7 +237,7 @@ export const PROJECT_DETAILS = {
   },
 
   "sentiment-analysis": {
-    hero: "/Resources/hero-sentiment-analysis.png",
+    hero: "/Resources/hero-sentiment-analysis.webp",
     index: "05",
     category: "Deep Learning · NLP",
     status: "PyTorch Demo",
@@ -282,12 +282,12 @@ export const PROJECT_DETAILS = {
     ],
     plates: [
       {
-        src: "/Resources/plate-sentiment-analysis-1.png",
+        src: "/Resources/plate-sentiment-analysis-1.webp",
         tag: "Model Architecture",
         caption: "Parallel bigram/trigram/4-gram CNN blocks flowing into Bi-LSTM & Sigmoid head",
       },
       {
-        src: "/Resources/plate-sentiment-analysis-2.png",
+        src: "/Resources/plate-sentiment-analysis-2.webp",
         tag: "Training Pipeline",
         caption: "Config-driven dataset -> train -> evaluate plots -> Gradio inference loop",
       },
@@ -295,7 +295,7 @@ export const PROJECT_DETAILS = {
   },
 
   "smartassist-ai-chatbot": {
-    hero: "/Resources/hero-smartassist-ai-chatbot.png",
+    hero: "/Resources/hero-smartassist-ai-chatbot.webp",
     index: "06",
     category: "Conversational AI",
     status: "Tested & Complete",
@@ -341,12 +341,12 @@ export const PROJECT_DETAILS = {
     ],
     plates: [
       {
-        src: "/Resources/plate-smartassist-ai-chatbot-1.png",
+        src: "/Resources/plate-smartassist-ai-chatbot-1.webp",
         tag: "Structured Intent Engine",
         caption: "12 NovaCart intents, strict JSON Schema contract, and grounded order lookups",
       },
       {
-        src: "/Resources/plate-smartassist-ai-chatbot-2.png",
+        src: "/Resources/plate-smartassist-ai-chatbot-2.webp",
         tag: "App & Eval Architecture",
         caption: "Flask session state, JSON knowledge base, and automated Groq eval suite",
       },
@@ -354,7 +354,7 @@ export const PROJECT_DETAILS = {
   },
 
   "chest-xray-classifier": {
-    hero: "/Resources/hero-chest-xray-classifier.png",
+    hero: "/Resources/hero-chest-xray-classifier.webp",
     index: "07",
     category: "Computer Vision",
     status: "Streamlit Demo",
@@ -394,12 +394,12 @@ export const PROJECT_DETAILS = {
     ],
     plates: [
       {
-        src: "/Resources/plate-chest-xray-classifier-1.png",
+        src: "/Resources/plate-chest-xray-classifier-1.webp",
         tag: "Classification Flow",
         caption: "Radiograph upload, Pillow preprocessing, CNN pass, and confidence readout",
       },
       {
-        src: "/Resources/plate-chest-xray-classifier-2.png",
+        src: "/Resources/plate-chest-xray-classifier-2.webp",
         tag: "Minimal Stack Map",
         caption: "Compact 4-file TensorFlow/Keras + Streamlit deployment footprint",
       },
@@ -407,7 +407,7 @@ export const PROJECT_DETAILS = {
   },
 
   "crowdwisdom-hermes": {
-    hero: "/Resources/hero-crowdwisdom-hermes.png",
+    hero: "/Resources/hero-crowdwisdom-hermes.webp",
     index: "08",
     category: "AI Marketing Workflow",
     status: "Delivered Creative",
@@ -453,12 +453,12 @@ export const PROJECT_DETAILS = {
     ],
     plates: [
       {
-        src: "/Resources/plate-crowdwisdom-hermes-1.png",
+        src: "/Resources/plate-crowdwisdom-hermes-1.webp",
         tag: "Creative Pipeline",
         caption: "Three-stage Hermes workflow producing 'Who's Right?' in 9:16 & 16:9",
       },
       {
-        src: "/Resources/plate-crowdwisdom-hermes-2.png",
+        src: "/Resources/plate-crowdwisdom-hermes-2.webp",
         tag: "Artifact Architecture",
         caption: "JSON research artifacts -> storyboard -> Atelier HTML -> FFmpeg MP4 deliverables",
       },
@@ -466,7 +466,7 @@ export const PROJECT_DETAILS = {
   },
 
   "resume-screening-ai": {
-    hero: "/Resources/hero-resume-screening-ai.png",
+    hero: "/Resources/hero-resume-screening-ai.webp",
     index: "09",
     category: "Explainable AI",
     status: "Streamlit + Flask",
@@ -511,12 +511,12 @@ export const PROJECT_DETAILS = {
     ],
     plates: [
       {
-        src: "/Resources/plate-resume-screening-ai-1.png",
+        src: "/Resources/plate-resume-screening-ai-1.webp",
         tag: "Explainable Scoring UI",
         caption: "Skill coverage + TF-IDF cosine similarity breakdown with CSV export",
       },
       {
-        src: "/Resources/plate-resume-screening-ai-2.png",
+        src: "/Resources/plate-resume-screening-ai-2.webp",
         tag: "NLP Module Map",
         caption: "Batch parser -> custom NLP processor -> matcher -> dual Streamlit/Flask UI",
       },
@@ -524,7 +524,7 @@ export const PROJECT_DETAILS = {
   },
 
   "student-at-risk-prediction": {
-    hero: "/Resources/hero-student-at-risk-prediction.png",
+    hero: "/Resources/hero-student-at-risk-prediction.webp",
     index: "10",
     category: "EdTech · Machine Learning",
     status: "Streamlit Dashboard",
@@ -572,12 +572,12 @@ export const PROJECT_DETAILS = {
     ],
     plates: [
       {
-        src: "/Resources/plate-student-at-risk-prediction-1.png",
+        src: "/Resources/plate-student-at-risk-prediction-1.webp",
         tag: "Risk & Intervention",
         caption: "60%/70% monitoring thresholds paired with Groq AI Study Guide & Gmail review",
       },
       {
-        src: "/Resources/plate-student-at-risk-prediction-2.png",
+        src: "/Resources/plate-student-at-risk-prediction-2.webp",
         tag: "Repository Topology",
         caption: "Streamlit dashboard, trained models, ai_study_guide/, tests & governance docs",
       },
